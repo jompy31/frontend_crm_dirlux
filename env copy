@@ -1,0 +1,5 @@
+# Base URL del Backend
+REACT_APP_BACKEND_URL=http://172.16.20.33:5000  
+
+# Configuración para cierre automático de tickets
+REACT_APP_HOURS_CLOSE_TICKETS_AUTO=24  # Número de horas para cierre automático de tickets
