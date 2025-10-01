@@ -9,8 +9,8 @@ export function socketConnection(params) {
 
   const isProduction = process.env.NODE_ENV === "production";
   const baseUrl = process.env.REACT_APP_BACKEND_URL.replace(/\/+$/, ""); // Remove trailing slashes
-  const socketUri = isProduction ? baseUrl.split('/programas/backendjsport')[0] : baseUrl;
-  const socketPath = isProduction ? "/programas/backendjsport/socket.io" : "/socket.io";
+  const socketUri = isProduction ? baseUrl.split('/programas/backendcrm')[0] : baseUrl;
+  const socketPath = isProduction ? "/programas/backendcrm/socket.io" : "/socket.io";
   console.log("socketUri", socketUri);
   console.log("socketPath", socketPath);
 

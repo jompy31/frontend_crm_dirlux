@@ -47,7 +47,7 @@ const Routes = () => {
   }, []);
 
   return (
-    <BrowserRouter basename="/programas/jsportchat/crm">
+    <BrowserRouter basename="/programas/crm/crm">
       <AuthProvider>
         <TicketsContextProvider>
           <Switch>
